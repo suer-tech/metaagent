@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Sandboxed agents (local/generated)
+agents_registry/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# IDE
+.idea/
+
+# Run logs
+logs/

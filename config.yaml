@@ -1,0 +1,31 @@
+providers:
+  anthropic:
+    api_key_env: ANTHROPIC_API_KEY
+    default_model: claude-sonnet-4-20250514
+  openai:
+    api_key_env: OPENAI_API_KEY
+    default_model: gpt-4o
+  openrouter:
+    api_key_env: OPENROUTER_API_KEY
+    default_model: anthropic/claude-sonnet-4
+  local:
+    base_url: http://localhost:11434
+    default_model: llama3
+
+metaagent:
+  provider: anthropic
+  model: claude-sonnet-4-20250514
+  max_iterations: 50
+  approval_mode: semi_autonomous
+
+sandbox:
+  base_dir: ./agents_registry
+  max_file_size_mb: 10
+
+context:
+  token_threshold: 50000
+  keep_recent_tools: 3
+
+generation:
+  max_parallel_subagents: 4
+  max_iterations: 3
